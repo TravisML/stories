@@ -62,7 +62,7 @@ The groans increased in magnitude as the engines further accelerated our rotatio
 
 I remained buckled into the seat for a while.  Everything was going great, until this.  It wasn't a crippling issue.  Gravity was a luxury that was by no means required to do what we came to do.  It was likely a fixable issue; we just needed some of the mechanical crew to be able to address any repairs necessary.  Yet, I still felt exceptionally frustrated by the emergence of this problem.  We were about fifteen minutes away from having gravity and being able to rest.  Now, we would instead need to rest while worrying about whether or not this issue would be able to be fixed, and if we'd be able to get everyone we needed out of hibernation without the benefit of gravity.  
 
-## Repairs
+## Diagnostics
 
 We spent 6 hours resting before we started the arduous task of pulling another twelve people out of hibernation without the benefit of gravity or personal experience.  Except for a few members of the command crew, these weren't grizzled deep space veterans.  Most of them were engineers or laborers who would spent their entire lives working on ships in dry-dock orbits.  A few had been on extended journeys, but even they had only spent a handful of times in hibernation, and I don't think a single one had ever been pulled out in zeeg.  Each one was more work than it was to pull myself and the rest of the hibernation crew out.  It was absolutely exhausting.  We spent nearly 30 hours helping these people acclimate and filling them in on the situation.
 
@@ -116,7 +116,93 @@ Another bang, but much, much closer.  The entire room shook.  This time, I didn'
 
 "Yeah.  Yeah, you're probably right.  Thanks for the sanity check, won't bug ya again," I responded after an excruciatingly long pause.  She didn't reply.
 
-Morning took a long time to come.  There were no more noises in the night, at least, but the whole incident spooked me a bit.  Probably some residual paranoia from the hibernation process, I told myself.  I wasn't good at lying to others, let alone myself.  Paranoia was a common and sometimes debilitating side effect of hibernation.  I'd never experienced it.
+Morning took a long time to come.  There were no more noises in the night, at least, but the whole incident spooked me a bit.  Probably some residual paranoia from the hibernation process, I told myself.  I wasn't good at lying to others, let alone myself.  Paranoia was a common and sometimes debilitating side effect of hibernation.  Before today, I'd never experienced it.
 
+The captain called the command staff together.  Technically, we weren't part of command, but he requested that one of us attend to discuss the enviro reanimations.  Being the most senior, it was only appropriate that I go.  He had already granted tentative approval to begin the process last night, so I sent the other three off to get started.  I pushed off down the long, quiet corridors towards the bridge conference room.
 
+"Appreciate everyone getting here in a timely manner," the captain said as the last few folks floated in and grabbed onto some handholds.  "We have a big list of tasks to discuss."
+
+The conversation was mostly irrelevant to me.  I didn't have any input in matters of ship functionality outside of the hibernation process.  Still, I made a best effort to pay attention, despite the heavy weight bearing down my eyelids from the long night.  Every now and then, I caught my focus drifting into the quiet recesses of sleep and pulled myself back.
+
+"The engineers have identified several major issues - which I can go into details on if you'd like - with the rotational track and engines for the habitation ring," Reeger's comment brought my focus back to 100%.  Weren't repairs already started?
+
+"No need for that.  Do we have an ETA on when repair work can begin?" the captain asked plainly.
+
+"Didn't we have crews out last night?" I interrupted.  It wasn't my place, but the comments seemed so odd given the conversation I had with one of the bridge officers last night.
+
+"No.  Why would you think that?" the captain responded with a bit of irritation on his lips.
+
+"My apologies.  I heard some loud noises last night, and when I contacted the bridge, someone told me that it was just the repair crews," I tried to be polite in my response, but I was also irritated.  I was extraordinarily tired because of the banging and scraping from the repair crews.
+
+"I don't know who would have told you that," the captain said, confused.  "I was on the bridge all night, getting regular updates on the diagnostics from Reeger, and you never contacted the bridge."
+
+I was dumbfounded.  I had, with certainty, gotten out of my sleeping bag, floated to my comm, and called the bridge.  It wasn't a dream.  Before I had left for the bridge, Leanne had even asked me if I was able to get any sleep after I called her.  I contacted the bridge and her in the same series of actions.  "Captain, I'm not sure what's going on, but I called the bridge at least once.  I remember calling twice, but I'd be willing to accept that the first time was a dream.  The second was not.  I called Leanne right after talking to someone on the bridge because the noises in my quarters were so loud it was making it impossible to sleep."
+
+The captain looked over towards a shorter, slightly darker skinned man.  "Did you talk to him at any point last night?" he asked.
+
+The man - our communication officer, Reginald Anderson - shook his head. "Every call that came in last night was handled by you," he said bluntly.  This was madness.  
+
+"I think you should report to medical after this," the captain finally said after stroking his chin a few times with a furled brow.  "In fact, let's just hop into the topic of reanimating the enviro crew.  I know we spoke briefly yesterday evening, but could you fill the rest of the crew in on the plan?" the captain asked.  We went through the details for a solid fifteen minutes and the captain dismissed me to medical.  I was going to have to head there after the meeting anyway.  We needed to get a few of the support staff up to speed so that our plan could be executed in a timely manner.  
+
+Medical was on nearly the opposite side of the habitation ring.  The only good thing about zeeg was that long journeys like this were pretty easy compared to walking.  Just give yourself a shove in the right direction and float.  Unfortunately, there were quite a few people up and moving now, and the nature of the ring shape meant changing directions often.
+
+Medical was one of the most visually pleasing parts of the ship.  While most of the ship was the cold, depressing color of steel, medical was a vibrant white.  This wasn't out of kindness.  The white walls, floors, and ceilings made it easier to find and clean up any contamination.  The pleasant glow was simply a nice side effect.  The window, however, was a deliberate choice.  The ship itself was built with very few viewports of any kind, instead relying on external cameras for visuals.  Medical, however, had a massive window stretching from one side to the other, looking out on the blackness of space.  The psychologists who were consulted for livability improvements on the ship made the very good point that people could be trapped in medical for long periods.  At the very least, allowing them a view of space - or, in our current case, of the moon we would soon be colonizing - would help with moral.  
+
+I ended up staring out the window for long enough that one of the medical staff finally came over to get my attention.  STACC 1792-1b floated peacefully ahead of us, glowing gently in the light from the local sun.  Above it, the super-Earth STACC 1792 1 proper dominated the view.  Unlike our colonization target, 1792 itself was a barren wasteland.  Despite its enormous mass, its atmosphere had been stripped away at some point in the past.  Its surface was stark and barren, varying in shades of grey and brown.  Mountain ranges stretched across its surface, and huge craters dotted the surface.  At one point in time, it may have been a paradise, but now, it was nothing more than desolate reminder of the uncaring nature of the universe. 
+
+"Beautiful view, huh?" the nurse said.  She was a young woman with pale skin in your average nurse's scrubs.
+
+"It is," I responded.  I was a bit jealous.  The only other major viewports on the ship were in the observation deck and the bridge deck.  The rest of the ship was sealed up tight.  None of the quarters had any windows at all, and the exterior hallways only had a handful of tiny portholes to look through.  
+
+"Captain said you were on your way.  Let's talk about your experience last night and see if we can figure out what's going on," she said softly, with a small smile on the edges of her lips. I gave a small smile back and nodded.  She pushed off towards a treatment room and I followed not far behind.
+
+There was nothing wrong with me that the nurse or one of the doctors could find.  Hibernation-induced paranoia had several chemical indicators - biproducts from your body processing the chemicals used to induce unconsciousness - that should have been present if that was the cause.  Other causes - brain tumors, chemical exposure, concussion - were likewise ruled out.  The best thing the doctor could say was, "Probably just stress.  Going to give you some anxiety and sleep medication for a few days that will hopefully eliminate the problem."  I gave him a simple nod and a thank you before pivoting the conversation to more serious matters.
+
+"We need four staff - nurses or doctors - to meet the timeline presented to the captain.  I'm not picky about who," I said to the doctor.  
+
+"Things are quiet right now, so you can take doctors Rodriguez and Darowitz.  Let them pick a couple nurses," he responded.  I was a little surprised.  Those were, aside from the chief physician himself, the most senior members of the medical staff.  He was right, though.  There wasn't much chance of anything going wrong aside from bringing the enviro team out of hibernation until the repair crews were able to start, so bringing the best physicians and their choice of nurses with was the most responsible use of resources.
+
+"That sounds great," I said to him, before shaking his hand and pushing out of the treatment room to go find the two doctors in question.  
+
+## Environment
+
+With eight of us, we chose to rotate four crews of two to bring the two dozen environmental team members out of hibernation.  Each hibernation specialist was teamed up with a medical team member.  I took one of the nurses, Terrance Henrik, to start on the more senior members of the crew while the rest started at the bottom.  Terrance was one of the few crew members aside from Julia that I did have experience working with.  I was glad when Dr. Darowitz requested him.  This wasn't even the first time he'd provided hibernation assistance to me.  Our last mission before leaving the Solar System was a deep Kuiper Belt crew rotation run.  
+
+"Know any of the enviro crew?" I asked him as we prepared Colleen Paster - the chief environmental scientist - for reanimation. 
+
+"Nah, mostly worked on mining and deep space runs, nothing near the habitable worlds," he replied.  "I doubt the environmental crew knows many people outside of their own department on this ship.  After all, there wasn't much need for environmental scientists back in Sol, outside of Earth."
+
+"True."  I gave one of the fluid tubes a strong yank out of the hibernation pod.  A spray of sticky breathing fluid showered the chamber.  "Damn, sorry," I apologized to Terrence.  Dealing with fluids in zeeg was one of the worst problems to deal with.  At least the breathing fluid was more of a gel than a liquid.  "I'll grab a vac," I started, but Terrance cut me off.
+
+"Nah, you're the hibernation specialist, I got it," he said as he turned and pushed himself toward the exit of the room.  I shrugged and resumed the task of hooking in the new fluid line.  While the other specialists and myself had to deal with simply having the fluid drained and then waking naturally - which never took very long - other crew got the benefit of a fresh line of breathing fluid that used a much lighter compound with dozens of mood stabilizers and other forms of medication in it.  The irony of it was that the people we helped out would still likely suffer more adverse effects than we did.  One of the facts of deep space hibernation was simply that nothing beat experience, and getting experience was, at the very least, a deeply unpleasant prospect to most people.  Hundreds of years and thousand, if not millions, of scientists had failed to find a combination of drugs that would fully mitigate the effects.  The slurry now pumping into Colleen's chamber would delay the effects and their initial onsets to give her time to adjust, but she'd go through every stage.  It would be spread over the first day or two rather than the first few minutes or hours, though, and that was significantly easier for the average person to tolerate than the onslaught I had to feel every single time I came out of hibernation.
+
+Terrance returned with a vacuum and tediously floated around trying to catch every last drop of hibernation fluid that had leaked out.  I felt guilty - after all, it was my responsibility - but I had to be the one doing this initial phase of reanimation.  While he had worked with me on before, he was still a nurse first and foremost, and lacked the intricate knowledge of the hibernation procedure.  By the time he had finished, Colleen's chamber had finally finished the fluid replacement phase.  
+
+"She's ready," I said to Terrance as he latched the vacuum to one of the many hand-holds on the wall of the chamber.  "Are you?"
+
+Terrance gave a nod.  I knew what he was expecting: she was going to emerge screaming and panicking.  We'd have to restrain her in all likelihood, and spend the next hour or two calming her down and stabilizing her before sending her over to medical for observation.  One of the first things taught to people pursuing a specialty in deep space hibernation was the terrifying and disturbing tales of the first handful of hibernation subjects.  These were not exaggerated tales or campfire stories; no, these were the true history of deep space travel and all of the blood, death, and suffering that came along with it.  Our job, above all else, was to prevent some of those stories from coming true again.
+
+To my shock, though, Colleen came out of hibernation just fine.  As her eyes opened, I brace myself for the screams and bites that I was so used to.  They didn't come.  She slowly turned her completely bald head toward me and blinked a few times.  "Wh-... where am I?" she asked, more calmly than I ever expected.
+
+"You're on a colony ship in orbit of a distant world.  You signed up for this, and we are here to help you recover from the effects of deep space hibernation," I responded as gently as I possibly could, and gave her a crooked smile.
+
+She blinked a few more times.  "Right.  Right.  I remember.  I thought.... did something happen?" she asked, now with a confused look on her face.
+
+I gave Terrance a similarly confused look.  "What do you mean?" I asked her, still as gently as possible.
+
+"They said it was going to be very stressful when we came out of hibernation.  Is that not what just happened?  This... this looks like the hibernation chamber... right?" 
+
+I didn't really know what to say.  Out of all my experiences, until this mission I had never had anyone this calm.  Thinking back to the prior days, though, I realized something.  Everyone came out of hibernation very easily.  That first day or two were already stressful enough that I didn't really notice it at the time.  It felt like a pleasant surprise, instead of something... unsettling.  "You must just be very well suited for it," I finally said to her with a fake grin, "Terrance here is a nurse.  We're going to help lift you out.  I need to warn you that there was an issue with the rotational drives preventing us from engaging artificial gravity, so you will be in zeeg.  Are you comfortable with that?"
+
+"Well... I've never been," she said with a tiny chuckle.  Nearly everyone aboard the ship had been put into hibernation planet-side, with the intention that they would come out in artificial gravity and the combination would hopefully mitigate the effects.  
+
+"Just don't try to move too fast.  Your muscles are going to feel very atrophied.  They are not; it just takes a while for your body to reacclimate and regain full motor function.  We'll help you over to the far wall, where we will help you into some clothes and give you a tether to a wall hold so you don't need to focus on balancing yourself.  Are you ready, or do you need more time?"
+
+"I think I'm good," she responded before furling her eyebrows slightly, "But they said that I would be brought out by a female crew member."
+
+"I'm very sorry that that isn't the case.  As I mentioned, we had an issue with the artificial gravity, which has resulted in some necessary changes to procedure.  The captain needed us to get you and your crew out as quickly as possible so that we could begin environmental analysis of the moon.  As the most experienced member of the hibernation crew, it was my call to assign teams for this, and I did not take that into consideration.  If you need, we can call in a different team now that you are awake and let them finish," I offered.  I did feel bad, but the circumstances required some... flexibility.  Had I known how well Colleen would handle the situation, I would have happily delegated the task to a couple of the women.  Without that foresight, though, I had to assume the worst and plan around it.  I was the most qualified to wake someone from their first hibernation, and Colleen was the most valuable member of the enviro crew.  
+
+"No, that won't be necessary, I understand," she replied.  I unintentionally let out a sigh of relief.  The last thing I wanted was to make anyone uncomfortable.
+
+We helped Colleen across.  She was stronger than I expected and managed to dress herself, thankfully.  
 
